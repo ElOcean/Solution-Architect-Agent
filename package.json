@@ -1,0 +1,45 @@
+{
+  "name": "mfiles-solution-architect-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-agent AI system for M-Files solution architecture and documentation",
+  "main": "dist/index.js",
+  "bin": {
+    "mfiles-agent": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch & node --watch dist/index.js",
+    "test": "node --test dist/**/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "m-files",
+    "solution-architecture",
+    "ai-agent",
+    "mcp",
+    "document-generation"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "natural": "^6.0.0",
+    "compromise": "^14.0.0",
+    "zod": "^3.22.0",
+    "uuid": "^9.0.0",
+    "marked": "^11.0.0",
+    "date-fns": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/natural": "^5.1.0",
+    "@types/uuid": "^9.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "M-Files Solution Architect Team",
+  "license": "MIT"
+}

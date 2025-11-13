@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mfiles-solution-agent": {
+      "command": "node",
+      "args": [
+        "/REPLACE/WITH/ABSOLUTE/PATH/TO/Solution-Architect-Agent/dist/index.js"
+      ],
+      "env": {
+        "DATA_DIR": "/REPLACE/WITH/ABSOLUTE/PATH/TO/Solution-Architect-Agent/data"
+      }
+    }
+  }
+}
